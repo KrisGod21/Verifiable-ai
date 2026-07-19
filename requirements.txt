@@ -1,0 +1,33 @@
+# Verifiable-AI — Python Dependencies
+# Python 3.11 required
+# Install: pip install -r requirements.txt
+#
+# PyTorch: CPU-first. The code auto-detects CUDA at runtime.
+# For CPU-only install (faster, smaller, reproducible on any machine):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Numerics
+numpy>=1.26.0
+scipy>=1.11.0
+
+# Machine learning utilities
+scikit-learn>=1.3.0
+
+# Data handling
+pandas>=2.1.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Configuration
+pyyaml>=6.0.1
+
+# Type checking / development
+typing-extensions>=4.8.0

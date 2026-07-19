@@ -1,0 +1,52 @@
+# Verifiable-AI: Quick Profile (For debugging and rapid pipeline testing)
+
+seed: 42
+dataset: mnist             # mnist, cifar10, synthetic
+num_clients: 10
+num_rounds: 5
+fraction_participate: 1.0
+fraction_malicious: 0.2     # 2 malicious clients out of 10
+
+# Dirichlet partition alpha
+alpha: 0.5
+
+# Training hyperparameters
+lr: 0.05
+optimizer: sgd
+momentum: 0.9
+weight_decay: 0.0001
+local_epochs: 1
+batch_size: 32
+
+# Attack options
+# Choose from: label_flip, model_replacement, constrain_scale, adaptive_stealth, none
+attack_type: model_replacement
+target_class: 1            # Target label for backdoor attacks
+src_class: 7               # Source label for label flip backdoor
+
+# Anomaly detector options
+# Choose from: hybrid, krum, trimmed_mean, none
+detector_type: hybrid
+
+# Hybrid detector weights: a, b, c, d
+coeff_spectral: 0.3
+coeff_mahal: 0.3
+coeff_cosine: 0.2
+coeff_trust: 0.2
+n_components: 3
+threshold_strategy: mad
+threshold_k: 2.5
+
+# Sampling Options
+# Choose from: uniform, risk_based, full_zkp, none
+sampling_policy: risk_based
+pos_k: 3                    # Number of clients sampled for ZK verification
+temperature: 1.0
+min_prob: 0.001
+trust_decay: 0.9
+init_trust: 0.9
+
+# ZK Stub Options
+zk_c1: 0.0000025            # Prover time coefficient
+zk_c2: 0.001                # Verifier time coefficient
+zk_c3: 10.0                 # Proof size coefficient

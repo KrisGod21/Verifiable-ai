@@ -1,0 +1,5 @@
+rule_id,description,source,location,execution_metadata,trace_status
+committed_global_model,Proof claim binds the client update to the committed global model hash.,zkp/benchmark_stub.py,generate_proof/verify_proof,"{""decision"": ""reject_on_mismatch"", ""public_input"": ""global_model_hash""}",complete
+declared_training_policy,Benchmark verifier accepts only the approved-training attestation.,zkp/benchmark_stub.py,verify_proof,"{""decision"": ""reject_on_false"", ""public_input"": ""procedure_attested""}",complete
+update_norm_bound,Verified update must satisfy the configured L2 norm bound.,zkp/benchmark_stub.py,verify_proof,"{""decision"": ""reject_above_bound"", ""public_input"": ""norm_bound""}",complete
+aggregation_gate,Flagged or proof-invalid sampled updates are excluded before FedAvg.,fl/server.py,_run_one_round,"{""decision"": ""exclude_ids""}",complete

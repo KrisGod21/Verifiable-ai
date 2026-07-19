@@ -1,0 +1,11 @@
+# Python and local runtime files
+__pycache__/
+*.py[cod]
+.mplconfig/
+
+# Downloaded datasets and transient rendering output
+data/
+paper/rendered/
+
+# Earlier accidental nested-output directory
+Verifiable-AI/

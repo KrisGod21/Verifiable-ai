@@ -1,0 +1,2 @@
+round,global_accuracy,global_loss,attack_success_rate,clean_accuracy,num_selected_clients,num_flagged,num_sampled_for_zkp,num_proof_rejected,empirical_sampled_malicious,empirical_proof_rejected_malicious,avg_anomaly_score,sampling_rate,detection_prob_estimate,avg_proof_gen_time_s,avg_verify_time_s,total_round_latency_s,communication_cost_bytes
+0,0.124,2.650811195373535,1.0,0.124,5,0,3,0,0,0,0.0,0.6,0.6000000000000008,19.696646639483482,4.833336182249089e-06,1.2189707000070484,8432840.0
